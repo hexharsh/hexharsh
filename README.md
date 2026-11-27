@@ -2,7 +2,7 @@
 
 ### Aspiring VAPT Analyst · Penetration Tester · Security Analyst
 
-I focus on **Vulnerability Assessment and Penetration Testing (VAPT)** across **web applications, APIs, and networks**, and on turning technical findings into **clear, actionable reports**. I practise in isolated home labs and document every assessment the way a professional deliverable should look: scoped, risk-rated, evidenced, and with practical remediation.
+I focus on **Vulnerability Assessment and Penetration Testing (VAPT)** across **web applications, APIs, and networks**, and on turning technical findings into **clear, actionable reports**. Most of what I know comes from breaking things in my own home lab, and I document each assessment the way I'd want to hand it to a client: scoped, risk-rated, evidenced, and with fixes a developer can actually apply.
 
 > 🔒 **All security testing shown on this profile was performed in authorized, isolated lab environments that I own** (for example OWASP Juice Shop, Metasploitable 2, and intentionally vulnerable APIs). I do not test systems without explicit permission.
 
@@ -37,18 +37,21 @@ I focus on **Vulnerability Assessment and Penetration Testing (VAPT)** across **
 **Vulnerability Scanning:** Nessus · OpenVAS
 **Platforms & Languages:** Kali Linux · Linux · Python · Git · Docker · Markdown
 
+<!-- TODO: uncomment and fill in
 ## 📚 Currently Learning
 
-- `[ADD, e.g., Active Directory attack and defence fundamentals]`
-- `[ADD, e.g., Cloud security assessment (AWS/Azure) and CIS Benchmarks]`
-- `[ADD, e.g., Preparing for a certification such as eJPT / PNPT / OSCP / CompTIA PenTest+]`
-- `[ADD, e.g., Hands-on labs on TryHackMe / Hack The Box]`
+- e.g. Active Directory attack and defence
+- e.g. Cloud security assessments (AWS/Azure) and CIS Benchmarks
+- e.g. certification prep (eJPT / PNPT / OSCP / PenTest+)
+-->
 
 ## 📫 Contact
 
+- **GitHub:** [@hexharsh](https://github.com/hexharsh)
+<!-- TODO: add your contact links
 - **LinkedIn:** [LinkedIn URL]
 - **Email:** [Email]
-- **GitHub:** [@hexharsh](https://github.com/hexharsh)
+-->
 
 ---
 
