@@ -37,6 +37,12 @@ I focus on **Vulnerability Assessment and Penetration Testing (VAPT)** across **
 **Vulnerability Scanning:** Nessus · OpenVAS
 **Platforms & Languages:** Kali Linux · Linux · Python · Git · Docker · Markdown
 
+## 🔗 Resources I Use
+
+| Resource | Why I use it |
+|---|---|
+| [Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) by [@mukul975](https://github.com/mukul975) | Open-source library of 800+ cybersecurity skills for AI agents, mapped to MITRE ATT&CK and NIST CSF 2.0 (community project, not affiliated with Anthropic) |
+
 <!-- TODO: uncomment and fill in
 ## 📚 Currently Learning
 
