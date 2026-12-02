@@ -27,6 +27,7 @@ I focus on **Vulnerability Assessment and Penetration Testing (VAPT)** across **
 | [network-vapt-metasploitable](https://github.com/hexharsh/network-vapt-metasploitable) | Network VAPT of Metasploitable 2: enumeration, exploitation, post-exploitation, CVSS-rated findings |
 | [api-security-assessment](https://github.com/hexharsh/api-security-assessment) | REST API security assessment mapped to the OWASP API Security Top 10 (2023) |
 | [vulnerability-assessment-report](https://github.com/hexharsh/vulnerability-assessment-report) | Multi-scanner vulnerability assessment with manual validation and risk prioritization |
+| [Burp_suite_Extension-](https://github.com/hexharsh/Burp_suite_Extension-) | Burp Suite extension that replays requests with swapped IDs, tokens or cookies to find IDOR/BOLA and privilege escalation |
 | [vapt-automation-tool](https://github.com/hexharsh/vapt-automation-tool) | Python tool: Nmap service scan → parsed results → Markdown report, with unit tests |
 | [vapt-report-templates](https://github.com/hexharsh/vapt-report-templates) | Reusable VAPT templates: report, executive summary, RoE, remediation plan, retest, findings register |
 
